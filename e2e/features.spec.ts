@@ -18,7 +18,7 @@ test("a college gets a one-page proposal brief with the numbers it chose", async
 test("the brief refuses numbers outside the programme's limits and says so", async ({ page }) => {
   await page.goto("/programmes/immersion/brief?students=5&days=3");
   await expect(page.getByText("30 students × 3 days × ₹3,000 = ₹2,70,000")).toBeVisible();
-  await expect(page.getByText("Cohorts start at 20 students", { exact: false })).toBeVisible();
+  await expect(page.getByText("Groups start at 20 students", { exact: false })).toBeVisible();
 });
 
 test("shortlist: save, share as a link, open it elsewhere, compare two", async ({ page, browser }) => {

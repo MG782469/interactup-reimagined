@@ -15,7 +15,7 @@ export function Estimator({ limits, briefHref }: { limits: EstimateLimits; brief
   const dayOptions = Array.from({ length: limits.maxDays - limits.minDays + 1 }, (_, i) => limits.minDays + i);
 
   return (
-    <section aria-labelledby={`${id}-h`} className="card bg-cream p-4">
+    <section id="estimate" aria-labelledby={`${id}-h`} className="card scroll-mt-4 bg-cream p-4">
       <h3 id={`${id}-h`} className="eyebrow">
         {t("Estimate cost")}
       </h3>

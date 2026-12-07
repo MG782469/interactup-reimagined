@@ -35,6 +35,11 @@ export function DraftComposer({ purpose, programme, ideas }: Props) {
       <h3 id={`${id}-h`} className="eyebrow">
         {purpose === "brand" ? "Draft an enquiry" : "Draft a proposal"}
       </h3>
+      <ol className="mt-2 list-decimal space-y-0.5 pl-5 text-sm">
+        <li>Add your {purpose === "brand" ? "brand" : "club"} name and pick what you could contribute.</li>
+        <li>Check the message below; you can edit it.</li>
+        <li>Copy it or open it in WhatsApp, and send it yourself to InteractUp&apos;s team. Nothing is sent from this site.</li>
+      </ol>
       <label htmlFor={`${id}-n`} className="mt-3 block text-sm font-semibold">
         {who}
       </label>
@@ -44,6 +49,9 @@ export function DraftComposer({ purpose, programme, ideas }: Props) {
         <legend className="text-sm font-semibold">
           What you could contribute <span className="font-normal text-muted">(ideas only; InteractUp confirms what is possible)</span>
         </legend>
+        {purpose === "club" && (
+          <p className="mt-1 text-sm text-muted">Short on budget? Offer what your club already has: a venue, volunteers, or an audience of members.</p>
+        )}
         <div className="mt-1 space-y-1">
           {ideas.map((t, i) => (
             <label key={t} className="flex min-h-11 items-center gap-2 text-sm">

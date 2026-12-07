@@ -18,6 +18,8 @@ const eslintConfig = [
       "out/**",
       "build/**",
       "next-env.d.ts",
+      // Node helper scripts (CommonJS) for the video and the submission document
+      "scripts/**/*.cjs",
     ],
   },
 ];

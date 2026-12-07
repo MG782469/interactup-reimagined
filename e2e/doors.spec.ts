@@ -102,7 +102,7 @@ test.describe("cost estimator uses the stored facts", () => {
     await page.goto("/programmes/immersion?door=college");
     await expect(page.getByText("30 students × 3 days × ₹3,000 = ₹2,70,000")).toBeVisible();
     await page.getByLabel("Students").fill("19");
-    await expect(page.getByText("Cohorts start at 20 students.")).toBeVisible();
+    await expect(page.getByText("Groups start at 20 students.")).toBeVisible();
     await page.getByLabel("Students").fill("20");
     await page.getByLabel("Days").selectOption("2");
     await expect(page.getByText("20 students × 2 days × ₹3,000 = ₹1,20,000")).toBeVisible();

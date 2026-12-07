@@ -135,6 +135,7 @@ A door in the link always wins (`?door=college`), then the visitor's saved choic
 | Accessibility (axe, WCAG 2.1 A and AA) on every page, both viewports, light and Midnight | **0 serious or critical issues** |
 | Lighthouse on the live site, mobile: Performance / Accessibility / Best Practices | **92–97 / 100 / 100** (desktop 100 / 100 / 100) |
 | Real-device check: faculty link sent over WhatsApp between two phones | Opened on the College view |
+| Pilot with 4 people on their own phones (8 Dec), no help given | New site: 4 of 4 tasks completed in 22–31 s. Old site: 0 of 2 fully completed. The key share journey was only partly completed, and we fixed what we saw ([docs/PILOT.md](docs/PILOT.md)) |
 
 Lighthouse SEO reads 63 only because every page is deliberately `noindex`.
 

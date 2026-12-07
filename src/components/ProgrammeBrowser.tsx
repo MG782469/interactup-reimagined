@@ -5,9 +5,11 @@ import { useState } from "react";
 import type { Door, Programme } from "@/content/schema";
 import { FeeLabel } from "./FeeLabel";
 import { SaveButton } from "./SaveButton";
+import { CADENCE } from "@/lib/labels";
 
 type Cost = "all" | "free" | "paid" | "unknown";
 type Who = "all" | "individual" | "cohort";
+type When = "all" | Programme["cadence"];
 const GOAL_LABEL: Record<string, string> = {
   all: "Any goal",
   speaking: "Speaking",
@@ -40,17 +42,20 @@ export function ProgrammeBrowser({ list, door }: { list: Programme[]; door: Door
   const [cost, setCost] = useState<Cost>("all");
   const [who, setWho] = useState<Who>("all");
   const [goal, setGoal] = useState<string>("all");
+  const [when, setWhen] = useState<When>("all");
+  const cadences = Array.from(new Set(list.map((p) => p.cadence))).filter((c) => c !== "not-stated");
   const goals = ["all", ...Array.from(new Set(list.flatMap((p) => p.goals)))];
   const shown = list.filter(
-    (p) => (cost === "all" || p.fee.status === cost) && (who === "all" || p.entry === who) && (goal === "all" || p.goals.includes(goal as never)),
+    (p) => (cost === "all" || p.fee.status === cost) && (who === "all" || p.entry === who) && (goal === "all" || p.goals.includes(goal as never)) && (when === "all" || p.cadence === when),
   );
-  const reset = () => { setCost("all"); setWho("all"); setGoal("all"); };
+  const reset = () => { setCost("all"); setWho("all"); setGoal("all"); setWhen("all"); };
 
   return (
     <>
-      <div className="mt-6 grid gap-4 rounded-2xl border-2 border-ink bg-white p-4 md:grid-cols-3">
+      <div className="mt-6 grid gap-4 rounded-2xl border-2 border-ink bg-white p-4 md:grid-cols-2 lg:grid-cols-4">
         <Chips label="Cost" value={cost} set={setCost} options={[["all", "All"], ["free", "Free (confirmed)"], ["paid", "Paid"], ["unknown", "Not confirmed"]]} />
         <Chips label="Who joins" value={who} set={setWho} options={[["all", "All"], ["individual", "Individuals"], ["cohort", "College groups"]]} />
+        <Chips label="How often" value={when} set={setWhen} options={[["all", "Any"], ...cadences.map((c) => [c, CADENCE[c]] as [When, string])]} />
         <Chips label="Goal" value={goal} set={setGoal} options={goals.map((g) => [g, GOAL_LABEL[g] ?? g] as [string, string])} />
       </div>
       <p role="status" className="mt-3 text-sm text-muted">
@@ -73,6 +78,9 @@ export function ProgrammeBrowser({ list, door }: { list: Programme[]; door: Door
               <p className="mt-1 text-sm">{p.tagline}</p>
               <div className="mt-3 flex flex-wrap items-center gap-2">
                 <FeeLabel fee={p.fee} />
+                {p.cadence !== "not-stated" && (
+                  <span className="inline-flex items-center rounded-full border-2 border-ink bg-white px-2.5 py-0.5 text-xs font-semibold">{CADENCE[p.cadence]}</span>
+                )}
                 <span className="text-xs text-muted">{p.entry === "cohort" ? "Booked by colleges" : "Join individually"}</span>
               </div>
               <div className="mt-auto flex flex-wrap gap-2 pt-4">

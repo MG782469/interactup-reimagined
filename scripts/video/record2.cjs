@@ -166,7 +166,7 @@ const hideBar = (page) => page.addStyleTag({ content: "div.fixed.bottom-0{displa
     await until(11.9);
     await s.fill("");
     await s.pressSequentially("10", { delay: 220 });
-    check(await page.getByText("Cohorts start at 20 students.").isVisible(), "10 shows the minimum");
+    check(await page.getByText("Groups start at 20 students.").isVisible(), "10 shows the minimum");
   });
 
   // 5. Proposal brief for the HOD

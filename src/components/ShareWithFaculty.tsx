@@ -4,6 +4,29 @@ import { useEffect, useRef, useState } from "react";
 import type { Programme } from "@/content/schema";
 import { Tilt } from "./Tilt";
 import { useT } from "@/lib/i18n";
+import { estimateCost, inr } from "@/lib/estimate";
+
+/** The worked example a professor asks for first: 30 students for 3 days, within the programme's limits. */
+export function exampleEstimate(p: Programme) {
+  if (p.entry !== "cohort" || !p.days || !p.minCohort || p.fee.status !== "paid" || !p.fee.ratePerStudentDay) return null;
+  const students = Math.max(30, p.minCohort);
+  const days = Math.min(Math.max(3, p.days.min), p.days.max);
+  const e = estimateCost(
+    { students, days },
+    { minCohort: p.minCohort, minDays: p.days.min, maxDays: p.days.max, rate: p.fee.ratePerStudentDay },
+  );
+  return e.ok ? { ...e, students, days } : null;
+}
+
+/** One-paragraph summary for the professor: the facts they decide on, then the link. */
+export function facultySummary(p: Programme) {
+  const parts: string[] = [];
+  if (p.days) parts.push(`${p.days.min}–${p.days.max} days${p.city ? ` in ${p.city}` : ""}`);
+  if (p.minCohort) parts.push(`groups of ${p.minCohort}+ students`);
+  if (p.fee.status === "paid" && p.fee.ratePerStudentDay) parts.push(`from ${inr(p.fee.ratePerStudentDay)} per student per day`);
+  const ex = exampleEstimate(p);
+  return `${p.title} (InteractUp), for our college: ${parts.join(", ")}.${ex ? ` For example, ${ex.formula}.` : ""} Details and the official proposal form:`;
+}
 
 export function facultyPath(programmeId: string) {
   return `/programmes/${programmeId}?door=college`;
@@ -15,7 +38,7 @@ export function useFacultyShare(p: Programme) {
   const [status, setStatus] = useState("");
   useEffect(() => setLink(`${window.location.origin}${facultyPath(p.id)}`), [p.id]);
 
-  const text = `${p.title} (InteractUp): duration, cohort size and starting cost for our college.`;
+  const text = facultySummary(p);
 
   async function copy() {
     try {
@@ -82,7 +105,7 @@ export function ShareWithFaculty({ programme: p, shareApi }: { programme: Progra
             <p className="px-2 py-1.5 text-[11px] break-all text-[#0b6bcb]">{link}</p>
           </div>
         </div>
-        <figcaption className="sr-only">Preview of the shared link: {p.title}, Faculty view, with duration, cohort size and cost.</figcaption>
+        <figcaption className="sr-only">Preview of the shared link: {p.title}, Faculty view, with duration, group size and cost.</figcaption>
       </figure>
       </Tilt>
       <div className="mt-3 flex flex-wrap gap-2">

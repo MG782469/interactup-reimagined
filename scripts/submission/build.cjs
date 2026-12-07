@@ -110,7 +110,7 @@ const children = [
   table([1.3, 3, 3.4], [
     ["Door", "Sees first", "Next step"],
     ["Student", "What you will do, fee, schedule", "Apply on the official form; for programmes only colleges can book, Share with faculty"],
-    ["College", "Duration, cohort size, cost basis, live estimate", "View official programme (its Request proposal form)"],
+    ["College", "Duration, group size, cost basis, live estimate", "View official programme (its Request proposal form)"],
     ["Brand", "Who takes part, formats", "A drafted enquiry: preview, edit, copy, or open in WhatsApp"],
     ["Club", "Next dates, or an honest empty state", "Attend an event, or Propose a collaboration (two separate actions)"],
   ]),
@@ -168,7 +168,17 @@ const children = [
   p([t("Method: a student sends the Immersion faculty link from their phone without instructions; a professor opens it cold on another phone. Then 3–5 people do three tasks, half on the old site first. We report what we measured, including misses.")]),
   p([t("First finding (7 Dec): ", { bold: true }), t("a test enquiry from the Brand door reached InteractUp's real team as “on behalf of our brand”, because the draft filled in a placeholder when the name was empty. Fix: the draft never invents a sender, Copy and Open in WhatsApp stay disabled until a real name is entered, and the form says the message goes to the real team. Covered by a unit test and an end-to-end test.")]),
   p([t("Two-phone check (8 Dec): ", { bold: true }), t("the faculty link was sent over WhatsApp from one real phone and opened on another; it opened straight on the College view.")]),
-  p([todo("ADD after Thursday's pilot: number of people, what they did, task results, hesitations, and the fixes made. Fill from docs/PILOT.md")]),
+  p([t("Pilot (8 Dec): ", { bold: true }), t("4 people (3 students, 1 teacher) on their own phones, with no help. On the new site, all 4 of the 4 open tasks were completed (22–31 s each). On the old site, 0 of 2 were fully completed: one was given up after 65 s, one was only partly done. The key journey was only partly completed: the student copied the page URL by hand instead of finding Share with faculty, and the teacher stumbled on the word “cohort” and looked for the 30-student, 3-day cost.")]),
+  table([3, 4], [
+    ["What we saw", "What we changed (all 81 end-to-end tests pass)"],
+    ["Student 1 missed Share with faculty and copied the page URL", "A “Send it to your professor” card at the top of the Student view"],
+    ["The student wanted a short summary for the professor", "The shared message is a summary: duration, group size, rate, and 30 × 3 days = ₹2,70,000"],
+    ["Teacher 1 scrolled twice to find the 30 × 3 cost", "An “Example cost” card opens the College view"],
+    ["“Cohort” slowed the teacher down", "Plain words on screen: “group”, “Groups start at 20 students”"],
+    ["Free and Weekly weren't clear at a glance", "Fee and schedule tags on every card, a solid green Free tag, a How often filter"],
+    ["A club asked about low budgets; a brand wanted the steps in one place", "Three numbered steps on both drafts; a low-budget hint for clubs"],
+  ]),
+  p([t("Full notes: docs/PILOT.md. Next: re-run the two-phone journey with new people.", { size: 18, color: MUTED })]),
 
   h1("8. Tools and AI disclosure"),
   table([2.2, 5], [

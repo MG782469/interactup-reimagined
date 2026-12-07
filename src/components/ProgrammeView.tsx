@@ -8,7 +8,8 @@ import { DOOR_META, STORAGE_KEY, isDoor, resolveDoor } from "@/lib/door";
 import { DraftComposer } from "./DraftComposer";
 import { Estimator } from "./Estimator";
 import { FeeLabel } from "./FeeLabel";
-import { ShareWithFaculty, useFacultyShare } from "./ShareWithFaculty";
+import { ShareWithFaculty, exampleEstimate, useFacultyShare } from "./ShareWithFaculty";
+import { inr } from "@/lib/estimate";
 import { morph } from "@/lib/motion";
 import { SaveButton } from "./SaveButton";
 import { CADENCE } from "@/lib/labels";
@@ -150,17 +151,30 @@ function StudentView({ p, shareApi }: { p: Programme; shareApi: ReturnType<typeo
   const a = p.actions.student;
   const t = useT();
   const hi = useLang() === "hi";
+  const ex = exampleEstimate(p);
   return (
+    <>
+    {a.kind === "share" && (
+      <section aria-labelledby="send-prof-h" className="card mb-6 p-4">
+        <h2 id="send-prof-h" className="font-display text-xl font-bold">{t("Like it? Send it to your professor")}</h2>
+        <p className="mt-1 text-sm">
+          {hi
+            ? `कॉलेज इसे ${p.minCohort}+ स्टूडेंट्स के ग्रुप के लिए बुक करते हैं, इसलिए आप अकेले नहीं जुड़ सकते। आपके प्रोफ़ेसर को एक छोटा सार मिलेगा: अवधि, ग्रुप साइज़, ख़र्च${ex ? ` (जैसे ${ex.students} स्टूडेंट्स × ${ex.days} दिन = ${inr(ex.total)})` : ""} और आधिकारिक प्रपोज़ल फ़ॉर्म।`
+            : `Colleges book this for groups of ${p.minCohort}+ students, so you can't join alone. Your professor gets a short summary: duration, group size, cost${ex ? ` (for example, ${ex.students} students × ${ex.days} days = ${inr(ex.total)})` : ""} and the official proposal form.`}
+        </p>
+        <div className="mt-3 flex flex-wrap gap-2">
+          <button type="button" className="btn btn-dark" onClick={shareApi.share}>{t("Send to your professor →")}</button>
+          <a className="btn" href="#share">{t("See what they'll get")}</a>
+        </div>
+        {/* Shown here too; the share panel's own status line announces it to screen readers. */}
+        {shareApi.status && <p aria-hidden="true" className="mt-2 text-sm">{t(shareApi.status)}</p>}
+      </section>
+    )}
     <Split
       left={<Highlights p={p} />}
       right={
         a.kind === "share" ? (
           <div className="space-y-3">
-            <p className="text-sm">
-              {hi
-                ? `कॉलेज इस प्रोग्राम को ${p.minCohort}+ स्टूडेंट्स के ग्रुप के लिए बुक करते हैं, इसलिए आप इसमें अकेले नहीं जुड़ सकते। अपने प्रोफ़ेसर को फ़ैकल्टी व्यू भेजें: उसमें अवधि, ग्रुप साइज़ और ख़र्च, सब है।`
-                : `Colleges book this programme for a group of ${p.minCohort}+ students, so you can't join it alone. Send your professor the faculty view: it has the duration, cohort size and cost they need.`}
-            </p>
             <ShareWithFaculty programme={p} shareApi={shareApi} />
           </div>
         ) : a.kind === "link" ? (
@@ -174,6 +188,7 @@ function StudentView({ p, shareApi }: { p: Programme; shareApi: ReturnType<typeo
         ) : null
       }
     />
+    </>
   );
 }
 
@@ -184,7 +199,8 @@ function CollegeView({ p }: { p: Programme }) {
   const rate = p.fee.status === "paid" ? p.fee.ratePerStudentDay : undefined;
   const facts: [string, string][] = [];
   if (p.days) facts.push([`${p.days.min}–${p.days.max} ${hi ? "दिन" : "days"}`, t("flexible duration")]);
-  if (p.minCohort) facts.push([`${p.minCohort}+ ${hi ? "स्टूडेंट्स" : "students"}`, t("per cohort")]);
+  if (p.minCohort) facts.push([`${p.minCohort}+ ${hi ? "स्टूडेंट्स" : "students"}`, t("per group")]);
+  const ex = exampleEstimate(p);
   if (rate) facts.push([hi ? `₹${rate.toLocaleString("en-IN")} से` : `From ₹${rate.toLocaleString("en-IN")}`, t("per student per day")]);
   if (p.included) facts.push([t("Included"), p.included.join(", ")]);
   if (!p.days && p.groupSize) facts.push([p.groupSize, t("how groups run today")]);
@@ -193,6 +209,15 @@ function CollegeView({ p }: { p: Programme }) {
     <Split
       left={
         <div>
+          {ex && (
+            <a href="#estimate" className="mb-4 block rounded-xl border-2 border-ink bg-white p-3 shadow-hard-sm">
+              <span className="eyebrow">{t("Example cost")}</span>
+              <span className="mt-1 block font-display text-2xl font-bold">
+                {hi ? `${ex.students} स्टूडेंट्स, ${ex.days} दिन: ${inr(ex.total)}` : `${ex.students} students, ${ex.days} days: ${inr(ex.total)}`}
+              </span>
+              <span className="text-sm text-muted">{t("A starting estimate. Change the numbers below ↓")}</span>
+            </a>
+          )}
           <h2 className="eyebrow">{t("What it takes")}</h2>
           <dl className="stagger mt-2 grid grid-cols-2 gap-2">
             {facts.map(([k, v]) => (
