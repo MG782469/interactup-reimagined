@@ -1,4 +1,4 @@
-const { chromium } = require("C:/Users/BIT/briefready/node_modules/playwright");
+const { chromium } = require("@playwright/test");
 const out = process.argv[2], B = process.argv[3] || "https://interactup-reimagined-six.vercel.app";
 (async () => {
   const browser = await chromium.launch({ channel: "msedge" });

@@ -80,7 +80,7 @@ const children = [
 
   table([2, 7], [
     ["Live website", [link(LIVE, LIVE)]],
-    ["Source code", [todo("ADD: public GitHub link")]],
+    ["Source code", [link("https://github.com/MG782469/interactup-reimagined", "https://github.com/MG782469/interactup-reimagined")]],
     ["Walkthrough video (3 min, with voice)", [link("https://youtu.be/o5LsOEAMX0c", "https://youtu.be/o5LsOEAMX0c")]],
   ], { header: false }),
   p(""),
