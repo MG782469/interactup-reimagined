@@ -1,0 +1,38 @@
+[
+  {
+    "id": "impromptu-debates",
+    "title": "Impromptu Debates & Stage Presence",
+    "kind": "competition",
+    "summary": "Get a surprise topic, share your ideas in 2 minutes and compete for a certified winner badge.",
+    "register": {
+      "label": "Register on WhatsApp",
+      "href": "https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0"
+    },
+    "source": "interactup.in home, 'Active competitions'",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "wellness-mixer",
+    "title": "Connect Circle Wellness Mixer",
+    "kind": "workshop",
+    "summary": "A curated wellness session: share stories, play bonding games and meet supportive people.",
+    "register": {
+      "label": "Register on the official form",
+      "href": "https://forms.gle/EJ5njy2RpcLyCZdo7"
+    },
+    "source": "interactup.in home, 'Active competitions'",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "casing-challenge",
+    "title": "Collaborative Soft Skills Casing Challenge",
+    "kind": "challenge",
+    "summary": "Solve practical business and social problems in friendly groups of 3.",
+    "register": {
+      "label": "Register on WhatsApp",
+      "href": "https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0"
+    },
+    "source": "interactup.in home, 'Active competitions'",
+    "lastVerified": "2026-12-07"
+  }
+]

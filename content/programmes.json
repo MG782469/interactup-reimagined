@@ -1,0 +1,772 @@
+[
+  {
+    "id": "immersion",
+    "title": "University Immersion Programme",
+    "tagline": "Multi-day programme in New Delhi with live market challenges, mind games and workshops.",
+    "entry": "cohort",
+    "cadence": "multi-day",
+    "commitment": "2–7 days, flexible",
+    "featured": true,
+    "city": "New Delhi",
+    "days": {
+      "min": 2,
+      "max": 7
+    },
+    "minCohort": 20,
+    "fee": {
+      "status": "paid",
+      "ratePerStudentDay": 3000,
+      "source": "interactup.in/immersion.html, 'Starting from ₹3,000 / student / day'",
+      "note": "Final quotes scale with accommodation tier, custom workshops and industry visits."
+    },
+    "goals": [
+      "college-trip",
+      "skills",
+      "speaking",
+      "startup"
+    ],
+    "highlights": [
+      {
+        "name": "Business Pitch",
+        "detail": "Turn a raw idea into a pitch, against the clock"
+      },
+      {
+        "name": "Real Delhi Market Challenge",
+        "detail": "Multiply a seed amount in a live market"
+      },
+      {
+        "name": "AdMack",
+        "detail": "An ad campaign from a surprise product brief"
+      },
+      {
+        "name": "Spotlight Arena",
+        "detail": "Spontaneous speaking on stage"
+      }
+    ],
+    "included": [
+      "Accommodation",
+      "Meals",
+      "Workshops and facilitators",
+      "Delhi sightseeing",
+      "All materials"
+    ],
+    "audience": "Student cohorts of 20+ from management, engineering, law and liberal-arts departments.",
+    "partnerIdeas": [
+      "Set a live product brief for the AdMack round",
+      "Judge the Business Pitch round",
+      "Sponsor prizes for the Grand Finale"
+    ],
+    "clubIdeas": [
+      "Host a practice pitch session before the Delhi immersion",
+      "Bring your members to an open-stage evening"
+    ],
+    "actions": {
+      "student": {
+        "kind": "share",
+        "door": "college"
+      },
+      "college": {
+        "kind": "link",
+        "label": "View official programme",
+        "href": "https://www.interactup.in/immersion.html"
+      },
+      "brand": {
+        "kind": "draft"
+      },
+      "community": {
+        "attend": {
+          "kind": "link",
+          "label": "See official announcements",
+          "href": "https://www.interactup.in/#announcements"
+        },
+        "propose": {
+          "kind": "draft"
+        }
+      }
+    },
+    "sourceUrl": "https://www.interactup.in/immersion.html",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "fluency-coaching",
+    "title": "Certified Fluency Coaching",
+    "tagline": "Small-group sessions with certified trainer Mrs. Shweta Shukla to beat stage fear.",
+    "entry": "individual",
+    "cadence": "weekly",
+    "commitment": "Weekly batches",
+    "featured": true,
+    "groupSize": "4 people per batch",
+    "fee": {
+      "status": "free",
+      "source": "InteractUp circle finder (interactup.in/#matchmaker), card label 'Free Coaching', seen 7 Dec 2026"
+    },
+    "goals": [
+      "speaking"
+    ],
+    "highlights": [
+      {
+        "name": "Weekly batches",
+        "detail": "Small groups capped at 4 people"
+      },
+      {
+        "name": "Impromptu speaking",
+        "detail": "Practise speaking without a script"
+      }
+    ],
+    "audience": "Students and young professionals working on speaking confidence.",
+    "partnerIdeas": [
+      "Offer a guest session on speaking at work",
+      "Sponsor certificates for a batch"
+    ],
+    "clubIdeas": [
+      "Run a joint impromptu-speaking evening",
+      "Invite a coach to your club meeting"
+    ],
+    "actions": {
+      "student": {
+        "kind": "link",
+        "label": "Apply on the official form",
+        "href": "https://forms.gle/SZy3e6jAoV2F4b1NA"
+      },
+      "college": {
+        "kind": "link",
+        "label": "Ask about a campus batch",
+        "href": "https://wa.me/918383848516"
+      },
+      "brand": {
+        "kind": "draft"
+      },
+      "community": {
+        "attend": {
+          "kind": "link",
+          "label": "See official announcements",
+          "href": "https://www.interactup.in/#announcements"
+        },
+        "propose": {
+          "kind": "draft"
+        }
+      }
+    },
+    "sourceUrl": "https://www.interactup.in/#matchmaker",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "weekend-showcases",
+    "title": "Weekend Active Showcases",
+    "tagline": "Weekend debates, speech contests and open fluency rounds in the community.",
+    "entry": "individual",
+    "cadence": "weekends",
+    "commitment": "Every weekend",
+    "fee": {
+      "status": "free",
+      "source": "InteractUp circle finder (interactup.in/#matchmaker), card label 'Free Community', seen 7 Dec 2026"
+    },
+    "goals": [
+      "speaking",
+      "networking"
+    ],
+    "highlights": [
+      {
+        "name": "Debates and speech contests",
+        "detail": "Open rounds every weekend"
+      },
+      {
+        "name": "Inner Circle",
+        "detail": "The community's way in to the Inner Circle"
+      }
+    ],
+    "audience": "Anyone in the InteractUp community who wants regular stage time.",
+    "partnerIdeas": [
+      "Set a debate motion from your industry",
+      "Sponsor a weekend contest prize"
+    ],
+    "clubIdeas": [
+      "Bring your debaters to a joint weekend round",
+      "Co-host a speech contest"
+    ],
+    "actions": {
+      "student": {
+        "kind": "link",
+        "label": "Join the official WhatsApp community",
+        "href": "https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0"
+      },
+      "college": {
+        "kind": "link",
+        "label": "Ask about a showcase on campus",
+        "href": "https://wa.me/918383848516"
+      },
+      "brand": {
+        "kind": "draft"
+      },
+      "community": {
+        "attend": {
+          "kind": "link",
+          "label": "See official announcements",
+          "href": "https://www.interactup.in/#announcements"
+        },
+        "propose": {
+          "kind": "draft"
+        }
+      }
+    },
+    "sourceUrl": "https://www.interactup.in/#matchmaker",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "connect-circle",
+    "title": "Connect Circle",
+    "tagline": "Peer circles of 10–12 for emotional support, wellness and real friendships.",
+    "entry": "individual",
+    "cadence": "bi-weekly",
+    "commitment": "Bi-weekly",
+    "featured": true,
+    "groupSize": "10–12 peers per circle",
+    "fee": {
+      "status": "free",
+      "source": "InteractUp circle finder (interactup.in/#matchmaker), card label 'Free', seen 7 Dec 2026"
+    },
+    "goals": [
+      "wellness",
+      "networking"
+    ],
+    "highlights": [
+      {
+        "name": "Wellness circles",
+        "detail": "Small curated groups of 10–12"
+      },
+      {
+        "name": "Mixers",
+        "detail": "Stories, bonding games and support"
+      }
+    ],
+    "audience": "Students and young professionals looking for supportive friendships.",
+    "partnerIdeas": [
+      "Host a wellness mixer at your venue",
+      "Offer a session on mental health at work"
+    ],
+    "clubIdeas": [
+      "Co-host a wellness mixer",
+      "Start a circle in your city"
+    ],
+    "actions": {
+      "student": {
+        "kind": "link",
+        "label": "Register on the official form",
+        "href": "https://forms.gle/EJ5njy2RpcLyCZdo7"
+      },
+      "college": {
+        "kind": "link",
+        "label": "Ask about a campus circle",
+        "href": "https://wa.me/918383848516"
+      },
+      "brand": {
+        "kind": "draft"
+      },
+      "community": {
+        "attend": {
+          "kind": "link",
+          "label": "See official announcements",
+          "href": "https://www.interactup.in/#announcements"
+        },
+        "propose": {
+          "kind": "draft"
+        }
+      }
+    },
+    "sourceUrl": "https://www.interactup.in/#matchmaker",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "theatre-collective",
+    "title": "Weirdo Theatre Collective",
+    "tagline": "A theatre collective for scriptwriters, actors and artists: writing, script-reading and live acting.",
+    "entry": "individual",
+    "cadence": "weekends",
+    "commitment": "Weekend practice",
+    "fee": {
+      "status": "free",
+      "source": "InteractUp circle finder (interactup.in/#matchmaker), card label 'Free', seen 7 Dec 2026"
+    },
+    "goals": [
+      "creative",
+      "speaking"
+    ],
+    "highlights": [
+      {
+        "name": "Script-reading",
+        "detail": "Read and shape new scripts together"
+      },
+      {
+        "name": "Live acting meetups",
+        "detail": "Perform and conquer speaking anxiety"
+      }
+    ],
+    "audience": "Writers, actors and artists, including complete beginners.",
+    "partnerIdeas": [
+      "Offer a venue for a live performance",
+      "Commission a short script on a theme"
+    ],
+    "clubIdeas": [
+      "Co-host a script-reading evening",
+      "Bring your drama society to a meetup"
+    ],
+    "actions": {
+      "student": {
+        "kind": "link",
+        "label": "Volunteer on the official form",
+        "href": "https://forms.gle/PW6s6u4vn4RMKpxs8"
+      },
+      "college": {
+        "kind": "link",
+        "label": "Ask about a theatre workshop",
+        "href": "https://wa.me/918383848516"
+      },
+      "brand": {
+        "kind": "draft"
+      },
+      "community": {
+        "attend": {
+          "kind": "link",
+          "label": "See official announcements",
+          "href": "https://www.interactup.in/#announcements"
+        },
+        "propose": {
+          "kind": "draft"
+        }
+      }
+    },
+    "sourceUrl": "https://www.interactup.in/#matchmaker",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "mind-nutrients",
+    "title": "Mind Nutrients",
+    "tagline": "Invite-only weekly groups of 6–7 where each member teaches a hard topic in 10 minutes.",
+    "entry": "individual",
+    "cadence": "weekly",
+    "commitment": "Weekly sessions",
+    "inviteOnly": true,
+    "groupSize": "6–7 members per group",
+    "fee": {
+      "status": "unknown"
+    },
+    "goals": [
+      "skills",
+      "career",
+      "networking"
+    ],
+    "highlights": [
+      {
+        "name": "Teach in 10 minutes",
+        "detail": "Casing frameworks, valuation, AI, startup models"
+      },
+      {
+        "name": "Invite-only",
+        "detail": "Apply for an invitation"
+      }
+    ],
+    "audience": "Student builders preparing for consulting, finance and startup roles.",
+    "partnerIdeas": [
+      "Set a real casing problem for a group",
+      "Send a practitioner to review the teach-backs"
+    ],
+    "clubIdeas": [
+      "Run a joint teach-back night",
+      "Share a topic list with your members"
+    ],
+    "actions": {
+      "student": {
+        "kind": "link",
+        "label": "Apply for an invitation",
+        "href": "https://forms.gle/HPDf9FKAobU9k91t7"
+      },
+      "college": {
+        "kind": "link",
+        "label": "Ask about a campus group",
+        "href": "https://wa.me/918383848516"
+      },
+      "brand": {
+        "kind": "draft"
+      },
+      "community": {
+        "attend": {
+          "kind": "link",
+          "label": "See official announcements",
+          "href": "https://www.interactup.in/#announcements"
+        },
+        "propose": {
+          "kind": "draft"
+        }
+      }
+    },
+    "sourceUrl": "https://www.interactup.in/#matchmaker",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "linkedin-branding",
+    "title": "LinkedIn Personal Branding",
+    "tagline": "A mastermind group for building organic LinkedIn visibility and a confident personal brand.",
+    "entry": "individual",
+    "cadence": "self-paced",
+    "commitment": "Lifetime access",
+    "fee": {
+      "status": "paid",
+      "price": 2500,
+      "source": "InteractUp circle finder (interactup.in/#matchmaker), card label 'Paid (2500 Rs)', seen 7 Dec 2026"
+    },
+    "goals": [
+      "career",
+      "networking"
+    ],
+    "highlights": [
+      {
+        "name": "Mastermind group",
+        "detail": "Peers growing their reach together"
+      },
+      {
+        "name": "Lifetime access",
+        "detail": "One payment, ongoing access"
+      }
+    ],
+    "audience": "Students and early-career professionals building a public profile.",
+    "partnerIdeas": [
+      "Run a session on what recruiters look for",
+      "Offer profile reviews for a cohort"
+    ],
+    "clubIdeas": [
+      "Host a joint profile-review night",
+      "Invite members to a branding session"
+    ],
+    "actions": {
+      "student": {
+        "kind": "link",
+        "label": "Open the official sign-up",
+        "href": "https://lnkd.in/dD9iUi76"
+      },
+      "college": {
+        "kind": "link",
+        "label": "Ask about a branding workshop",
+        "href": "https://wa.me/918383848516"
+      },
+      "brand": {
+        "kind": "draft"
+      },
+      "community": {
+        "attend": {
+          "kind": "link",
+          "label": "See official announcements",
+          "href": "https://www.interactup.in/#announcements"
+        },
+        "propose": {
+          "kind": "draft"
+        }
+      }
+    },
+    "sourceUrl": "https://www.interactup.in/#matchmaker",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "startup-group",
+    "title": "Start-Up Group",
+    "tagline": "A launchpad for early-stage student founders: weekly check-ins, co-founder matching and pitch practice.",
+    "entry": "individual",
+    "cadence": "weekly",
+    "commitment": "Weekly check-ins",
+    "fee": {
+      "status": "free",
+      "source": "InteractUp circle finder (interactup.in/#matchmaker), card label 'Free', seen 7 Dec 2026"
+    },
+    "goals": [
+      "startup",
+      "networking"
+    ],
+    "highlights": [
+      {
+        "name": "MVP testing",
+        "detail": "Launch a simple mock-up to the community"
+      },
+      {
+        "name": "Co-founder matching",
+        "detail": "Meet CA, MBA and tech minds"
+      },
+      {
+        "name": "Venture pitching",
+        "detail": "Practise in weekend showcases"
+      }
+    ],
+    "audience": "Student founders at the idea or early-product stage.",
+    "partnerIdeas": [
+      "Mentor a founder check-in",
+      "Offer credits or tools to early teams"
+    ],
+    "clubIdeas": [
+      "Co-host a pitch practice night",
+      "Bring your E-Cell to a weekly check-in"
+    ],
+    "actions": {
+      "student": {
+        "kind": "link",
+        "label": "Ask to join on WhatsApp",
+        "href": "https://wa.me/918383848516?text=Hi!%20I'm%20interested%20in%20joining%20the%20InteractUp%20Start-Up%20Group."
+      },
+      "college": {
+        "kind": "link",
+        "label": "Ask about a founders' session",
+        "href": "https://wa.me/918383848516"
+      },
+      "brand": {
+        "kind": "draft"
+      },
+      "community": {
+        "attend": {
+          "kind": "link",
+          "label": "See official announcements",
+          "href": "https://www.interactup.in/#announcements"
+        },
+        "propose": {
+          "kind": "draft"
+        }
+      }
+    },
+    "sourceUrl": "https://www.interactup.in/#matchmaker",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "blueprint-syndicate",
+    "title": "Blueprint Syndicate",
+    "tagline": "Join the core team as a partner to co-create and launch new community projects.",
+    "entry": "individual",
+    "cadence": "project-based",
+    "commitment": "Execution-based",
+    "fee": {
+      "status": "free",
+      "source": "InteractUp circle finder (interactup.in/#matchmaker), card label 'Free Partner Program', seen 7 Dec 2026"
+    },
+    "goals": [
+      "startup",
+      "skills"
+    ],
+    "highlights": [
+      {
+        "name": "Co-create projects",
+        "detail": "Structure and launch new initiatives"
+      },
+      {
+        "name": "Co-lead",
+        "detail": "Work alongside the core team"
+      }
+    ],
+    "audience": "Builders who want to run projects, not just attend them.",
+    "partnerIdeas": [
+      "Back a community project with resources",
+      "Propose a project your brand could co-run"
+    ],
+    "clubIdeas": [
+      "Propose a joint project",
+      "Lend members to a launch"
+    ],
+    "actions": {
+      "student": {
+        "kind": "link",
+        "label": "Apply on the official form",
+        "href": "https://forms.gle/HYiU5XBBmQqhFTzx6"
+      },
+      "college": {
+        "kind": "link",
+        "label": "Ask about a student project",
+        "href": "https://wa.me/918383848516"
+      },
+      "brand": {
+        "kind": "draft"
+      },
+      "community": {
+        "attend": {
+          "kind": "link",
+          "label": "See official announcements",
+          "href": "https://www.interactup.in/#announcements"
+        },
+        "propose": {
+          "kind": "draft"
+        }
+      }
+    },
+    "sourceUrl": "https://www.interactup.in/#matchmaker",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "interactup-social",
+    "title": "InteractUp Social",
+    "tagline": "The community's social-welfare arm: donation drives, youth mental-health support and service.",
+    "entry": "individual",
+    "cadence": "monthly",
+    "commitment": "Monthly projects",
+    "fee": {
+      "status": "free",
+      "source": "InteractUp circle finder (interactup.in/#matchmaker), card label 'Free Impact Group', seen 7 Dec 2026"
+    },
+    "goals": [
+      "social-impact",
+      "wellness"
+    ],
+    "highlights": [
+      {
+        "name": "Donation drives",
+        "detail": "Organised by members, monthly"
+      },
+      {
+        "name": "Community service",
+        "detail": "Including youth mental-health support"
+      }
+    ],
+    "audience": "Members who want to give back alongside their own growth.",
+    "partnerIdeas": [
+      "Match a donation drive",
+      "Volunteer your team for a service day"
+    ],
+    "clubIdeas": [
+      "Co-run a donation drive",
+      "Bring your NSS unit to a project"
+    ],
+    "actions": {
+      "student": {
+        "kind": "link",
+        "label": "Join the official WhatsApp community",
+        "href": "https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0"
+      },
+      "college": {
+        "kind": "link",
+        "label": "Ask about a service project",
+        "href": "https://wa.me/918383848516"
+      },
+      "brand": {
+        "kind": "draft"
+      },
+      "community": {
+        "attend": {
+          "kind": "link",
+          "label": "See official announcements",
+          "href": "https://www.interactup.in/#announcements"
+        },
+        "propose": {
+          "kind": "draft"
+        }
+      }
+    },
+    "sourceUrl": "https://www.interactup.in/#matchmaker",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "professionals-mba",
+    "title": "Professionals Group (MBA and CA)",
+    "tagline": "Local city meetups for MBA and CA students and professionals.",
+    "entry": "individual",
+    "onlyFor": "mba-ca",
+    "cadence": "not-stated",
+    "fee": {
+      "status": "unknown"
+    },
+    "goals": [
+      "networking",
+      "career"
+    ],
+    "highlights": [
+      {
+        "name": "City meetups",
+        "detail": "Networking with MBA and CA peers"
+      }
+    ],
+    "audience": "MBA and CA students and finance professionals.",
+    "partnerIdeas": [
+      "Host a city meetup",
+      "Run a session on careers in finance"
+    ],
+    "clubIdeas": [
+      "Co-host a city meetup",
+      "Invite members to your finance club event"
+    ],
+    "actions": {
+      "student": {
+        "kind": "link",
+        "label": "Submit details on the official form",
+        "href": "https://forms.gle/VrsZXdP883nYTSEh6"
+      },
+      "college": {
+        "kind": "link",
+        "label": "Ask about a campus meetup",
+        "href": "https://wa.me/918383848516"
+      },
+      "brand": {
+        "kind": "draft"
+      },
+      "community": {
+        "attend": {
+          "kind": "link",
+          "label": "See official announcements",
+          "href": "https://www.interactup.in/#announcements"
+        },
+        "propose": {
+          "kind": "draft"
+        }
+      }
+    },
+    "sourceUrl": "https://www.interactup.in/",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "professionals-non-mba",
+    "title": "Professionals Group (non-MBA)",
+    "tagline": "Local corporate chapters and referrals for working professionals.",
+    "entry": "individual",
+    "onlyFor": "working",
+    "cadence": "not-stated",
+    "fee": {
+      "status": "unknown"
+    },
+    "goals": [
+      "networking",
+      "career"
+    ],
+    "highlights": [
+      {
+        "name": "Corporate chapters",
+        "detail": "Local chapters with referrals"
+      }
+    ],
+    "audience": "Working professionals outside MBA and CA tracks.",
+    "partnerIdeas": [
+      "Host a chapter meetup at your office",
+      "Share open roles with the chapter"
+    ],
+    "clubIdeas": [
+      "Co-host a chapter evening",
+      "Invite alumni to a chapter meetup"
+    ],
+    "actions": {
+      "student": {
+        "kind": "link",
+        "label": "Submit details on the official form",
+        "href": "https://forms.gle/LbWEk6DzjZNLBHP2A"
+      },
+      "college": {
+        "kind": "link",
+        "label": "Ask about alumni chapters",
+        "href": "https://wa.me/918383848516"
+      },
+      "brand": {
+        "kind": "draft"
+      },
+      "community": {
+        "attend": {
+          "kind": "link",
+          "label": "See official announcements",
+          "href": "https://www.interactup.in/#announcements"
+        },
+        "propose": {
+          "kind": "draft"
+        }
+      }
+    },
+    "sourceUrl": "https://www.interactup.in/",
+    "lastVerified": "2026-12-07"
+  }
+]

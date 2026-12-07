@@ -1,0 +1,213 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fff8ee;
+  --color-ink: #121212;
+  --color-muted: #5b544b;
+  --color-student: #6d4aff;
+  --color-college: #0f9d58;
+  --color-brand: #e8930c;
+  --color-club: #ef4d5a;
+  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --shadow-hard: 4px 4px 0 #121212;
+  --shadow-hard-sm: 2px 2px 0 #121212;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-student);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full border-2 border-ink bg-cream px-4 py-2 text-sm font-semibold shadow-hard-sm transition-transform active:translate-x-px active:translate-y-px active:shadow-none;
+  }
+  .btn-dark {
+    @apply bg-ink text-cream;
+  }
+  .card {
+    @apply rounded-2xl border-2 border-ink bg-white shadow-hard;
+  }
+  .eyebrow {
+    @apply text-xs font-bold tracking-[0.14em] uppercase;
+  }
+  .field {
+    @apply w-full rounded-xl border-2 border-ink bg-white px-3 py-2.5 text-base;
+  }
+}
+
+.fade-in {
+  animation: fade-in 220ms ease-out;
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Door wash: the details area takes on the chosen door's colour. */
+.door-wash {
+  background: color-mix(in srgb, var(--accent, transparent) 10%, var(--color-cream));
+  border-top: 6px solid var(--accent, var(--color-ink));
+  transition:
+    background-color 300ms ease-out,
+    border-color 300ms ease-out;
+}
+
+/* Children arrive one after another, so the change reads as a re-arrangement. */
+.stagger > * {
+  animation: fade-in 260ms ease-out both;
+}
+.stagger > *:nth-child(2) { animation-delay: 40ms; }
+.stagger > *:nth-child(3) { animation-delay: 80ms; }
+.stagger > *:nth-child(4) { animation-delay: 120ms; }
+.stagger > *:nth-child(5) { animation-delay: 160ms; }
+
+
+/* ---------- 3D doors (home) ---------- */
+.door3d {
+  perspective: 520px;
+  flex: none;
+}
+.door-frame {
+  position: relative;
+  width: 46px;
+  height: 66px;
+  border: 3px solid var(--color-ink);
+  border-bottom-width: 5px;
+  border-radius: 8px 8px 2px 2px;
+  /* What you see through the open door: light in the door's colour. */
+  background: radial-gradient(circle at 35% 45%, #fff 0 18%, color-mix(in srgb, var(--door) 45%, #fff) 60%, var(--door));
+  transform-style: preserve-3d;
+}
+.door-leaf {
+  position: absolute;
+  inset: -1px;
+  border: 2px solid var(--color-ink);
+  border-radius: 6px 6px 0 0;
+  background:
+    linear-gradient(90deg, rgb(0 0 0 / 0.12), transparent 30%),
+    var(--door);
+  transform-origin: left center;
+  transform: rotateY(-16deg);
+  transition: transform 650ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  animation: door-knock 1100ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  animation-delay: var(--delay, 0ms);
+  box-shadow: 2px 0 0 var(--color-ink);
+}
+/* Panel lines and a knob, so it reads as a door. */
+.door-leaf::before {
+  content: "";
+  position: absolute;
+  inset: 7px 7px 9px;
+  border: 2px solid rgb(18 18 18 / 0.35);
+  border-radius: 3px;
+}
+.door-leaf::after {
+  content: "";
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-ink);
+}
+.group:hover .door-leaf,
+.group:focus-visible .door-leaf {
+  transform: rotateY(-76deg);
+}
+@keyframes door-knock {
+  0% { transform: rotateY(0deg); }
+  45% { transform: rotateY(-48deg); }
+  100% { transform: rotateY(-16deg); }
+}
+
+/* ---------- 3D tilt (share phone) ---------- */
+.tilt-stage {
+  perspective: 900px;
+}
+.tilt {
+  transform: rotateX(var(--rx, 4deg)) rotateY(var(--ry, -9deg));
+  transform-style: preserve-3d;
+  transition: transform 500ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  will-change: transform;
+}
+.tilt[data-active] {
+  transition-duration: 90ms;
+}
+
+/* ---------- Door switch morph ---------- */
+.door-details {
+  view-transition-name: door-details;
+}
+::view-transition-old(door-details) {
+  animation: morph-out 200ms ease-in both;
+}
+::view-transition-new(door-details) {
+  animation: morph-in 360ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@keyframes morph-out {
+  to { opacity: 0; transform: perspective(900px) rotateX(-6deg) translateY(-10px) scale(0.985); }
+}
+@keyframes morph-in {
+  from { opacity: 0; transform: perspective(900px) rotateX(8deg) translateY(16px) scale(0.985); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .door-leaf { animation: none; }
+  .tilt { transform: none; }
+}
+
+/* ---------- Print: the proposal brief prints alone, on A4 ---------- */
+@media print {
+  @page { size: A4; margin: 14mm; }
+  body { background: #fff; }
+  body > header, body > footer, body > a[href="#main"] { display: none !important; }
+  .brief .card { box-shadow: none; }
+}
+
+/* ---------- Midnight (dark) theme ----------
+   Every colour utility reads these variables, so swapping them re-themes the whole site.
+   Text that sits on a solid door colour stays dark (#121212) in both themes. */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-cream: #14131a;
+  --color-ink: #f4efe6;
+  --color-muted: #bdb5aa;
+  --color-white: #1f1d28;
+  --shadow-hard: 4px 4px 0 #6d4aff;
+  --shadow-hard-sm: 2px 2px 0 #6d4aff;
+}
+html[data-theme="dark"] :focus-visible {
+  outline-color: #b9a8ff;
+}
+html[data-theme="dark"] .door-leaf {
+  border-color: #121212;
+}
+/* The student purple is too dark to read as text on the Midnight background. */
+html[data-theme="dark"] .text-student {
+  color: #b9a8ff;
+}

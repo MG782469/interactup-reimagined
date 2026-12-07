@@ -1,0 +1,79 @@
+<!doctype html>
+<!-- Closing slide for the walkthrough video (line 10). Panels appear in time with the voice. -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  :root { --ink: #121212; --cream: #fff8ee; --s: #6d4aff; --c: #0f9d58; --b: #e8930c; --k: #ef4d5a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; width: 1280px; height: 720px; background: var(--cream); color: var(--ink); font-family: "Segoe UI", system-ui, sans-serif; overflow: hidden; }
+  .grid { position: absolute; inset: 40px 48px 120px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 22px; }
+  .p { border: 3px solid var(--ink); border-radius: 18px; background: #fff; box-shadow: 5px 5px 0 var(--ink); padding: 18px 22px; opacity: 0; transform: translateY(14px) scale(.98); animation: in .5s cubic-bezier(.2,.8,.2,1) forwards; }
+  .eyebrow { font-size: 13px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #5b544b; }
+  h2 { margin: 6px 0 10px; font-size: 26px; }
+  code, pre { font-family: Consolas, monospace; font-size: 15px; }
+  pre { margin: 0; white-space: pre-wrap; background: #f6f1e8; border-radius: 10px; padding: 10px 12px; }
+  .err { background: #1d1b24; color: #ffd7da; }
+  .big { display: flex; gap: 34px; align-items: baseline; }
+  .big b { font-size: 64px; line-height: 1; }
+  .big span { display: block; font-size: 15px; color: #5b544b; }
+  .close { position: absolute; inset: 0; background: var(--cream); display: grid; place-items: center; text-align: center; opacity: 0; animation: in .7s ease forwards; animation-delay: 19.2s; }
+  .doors { display: flex; gap: 18px; justify-content: center; margin-bottom: 26px; perspective: 600px; }
+  .door { width: 70px; height: 100px; border: 4px solid var(--ink); border-bottom-width: 7px; border-radius: 10px 10px 3px 3px; background: radial-gradient(circle at 35% 45%, #fff 0 18%, #ffeed4 60%, var(--d)); position: relative; }
+  .leaf { position: absolute; inset: -2px; border: 3px solid var(--ink); border-radius: 8px 8px 0 0; background: var(--d); transform-origin: left; animation: open 1.4s cubic-bezier(.2,.8,.2,1) forwards; }
+  .leaf::after { content: ""; position: absolute; right: 8px; top: 50%; width: 10px; height: 10px; border-radius: 50%; background: var(--ink); }
+  .close h1 { margin: 0; font-size: 64px; }
+  .close p { margin: 10px 0 0; font-size: 24px; }
+  @keyframes in { to { opacity: 1; transform: none; } }
+  @keyframes open { to { transform: rotateY(-70deg); } }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <section class="p" style="animation-delay:.6s">
+      <p class="eyebrow">Every fact has a source</p>
+      <h2>Stored once, with where it came from</h2>
+      <pre>"fee": {
+  "status": "paid",
+  "ratePerStudentDay": 3000,
+  "source": "interactup.in/immersion.html,
+             'Starting from ₹3,000 / student / day'"
+}</pre>
+    </section>
+    <section class="p" style="animation-delay:3.5s">
+      <p class="eyebrow">The build stops if one is missing</p>
+      <h2>Mistakes never go live</h2>
+      <pre class="err">content/programmes.json has 1 problem(s):
+  • item 1 ("immersion"), field "fee.source":
+    missing (this field is required)
+See docs/EDITING.md for what each field needs.</pre>
+    </section>
+    <section class="p" style="animation-delay:8.6s">
+      <p class="eyebrow">No code needed</p>
+      <h2>InteractUp's team edits one file</h2>
+      <p style="font-size:18px;margin:0">Open <code>content/programmes.json</code> on GitHub, change a fact, commit. The site rebuilds itself, and every page updates.</p>
+    </section>
+    <section class="p" style="animation-delay:13.6s">
+      <p class="eyebrow">Tested on phone and desktop</p>
+      <div class="big">
+        <div><b>44</b><span>unit tests</span></div>
+        <div><b>81</b><span>end-to-end tests</span></div>
+        <div><b>axe</b><span>accessibility, every page,<br />light and dark</span></div>
+      </div>
+    </section>
+  </div>
+  <div class="close">
+    <div>
+      <div class="doors">
+        <div class="door" style="--d:var(--s)"><div class="leaf" style="animation-delay:20.0s"></div></div>
+        <div class="door" style="--d:var(--c)"><div class="leaf" style="animation-delay:20.2s"></div></div>
+        <div class="door" style="--d:var(--b)"><div class="leaf" style="animation-delay:20.4s"></div></div>
+        <div class="door" style="--d:var(--k)"><div class="leaf" style="animation-delay:20.6s"></div></div>
+      </div>
+      <h1>One community, four doors</h1>
+      <p>interactup-reimagined-six.vercel.app</p>
+      <p style="font-size:16px;color:#5b544b">A concept redesign for the InteractUp Nexus Hackathon 2026, not the official site.</p>
+    </div>
+  </div>
+</body>
+</html>
